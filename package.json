@@ -10,7 +10,7 @@
     "postbuild": "next-sitemap"
   },
   "dependencies": {
-    "next": "16.4.2",
+    "next": "16.4.6",
     "next-sitemap": "^4.2.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -20,8 +20,8 @@
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
     "eslint": "^9",
-    "eslint-config-next": "16.4.2",
-    "semantic-release": "^25.0.3",
+    "eslint-config-next": "16.4.6",
+    "semantic-release": "^26.0.3",
     "tailwindcss": "^4"
   },
   "release": {
